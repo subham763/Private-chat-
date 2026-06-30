@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-neutral-900 text-white;
+  }
+}
+
+@layer utilities {
+  .mirror-x {
+    transform: scaleX(-1);
+  }
+  .local-video-preview {
+    transform: scaleX(-1);
+    transition: transform 0.3s ease;
+  }
+  .audio-bar {
+    @apply w-1 rounded-full bg-pink-500 animate-pulse;
+  }
+  .emoji-float {
+    animation: premiumDrift 3s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    pointer-events: none;
+    position: absolute;
+    opacity: 0;
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.3));
+  }
+}
+
+@keyframes premiumDrift {
+  0% { transform: translate(-50%, 0) scale(0.5) rotate(0deg); opacity: 0; }
+  20% { opacity: 1; transform: translate(-50%, -40px) scale(1.2) rotate(10deg); }
+  50% { transform: translate(-50%, -100px) scale(1.5) rotate(-10deg); }
+  100% { transform: translate(-50%, -250px) scale(2) rotate(20deg); opacity: 0; }
+}
+

@@ -1,0 +1,9 @@
+{
+  "name": "Remix: QuickRoom Chat",
+  "description": "Real-time, sharable link-based chat rooms.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
